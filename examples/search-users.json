@@ -1,0 +1,203 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "has_more": true,
+    "items": [
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/104103og324t3c8cj3c063ibpni4mc7g006r3toocpnpa4?imageView2/2/w/360/format/webp",
+        "description": "报社",
+        "follower": 0,
+        "id": "63d11800000000002702bee2",
+        "nickname": "人民日报",
+        "url": "https://www.xiaohongshu.com/user/profile/63d11800000000002702bee2",
+        "user_id": "63d11800000000002702bee2"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/63908ef4fb2cefd53c04fab5.jpg?imageView2/2/w/360/format/webp",
+        "description": "文化出版",
+        "follower": 0,
+        "id": "6281c3960000000021020c70",
+        "nickname": "人民日报出版社",
+        "url": "https://www.xiaohongshu.com/user/profile/6281c3960000000021020c70",
+        "user_id": "6281c3960000000021020c70"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31sfl7n89lk005q8let5dt3o58gmn7eg?imageView2/2/w/360/format/webp",
+        "description": "小红书号：QC49733296051",
+        "follower": 0,
+        "id": "6915774a0000000037028f05",
+        "nickname": "人民日报素材分享",
+        "url": "https://www.xiaohongshu.com/user/profile/6915774a0000000037028f05",
+        "user_id": "6915774a0000000037028f05"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3209vamublk0g5orthba7r5bjtd6sit8?imageView2/2/w/360/format/webp",
+        "description": "小红书号：6249667269",
+        "follower": 0,
+        "id": "637d8ad4000000001f019573",
+        "nickname": "人民日报摘抄集",
+        "url": "https://www.xiaohongshu.com/user/profile/637d8ad4000000001f019573",
+        "user_id": "637d8ad4000000001f019573"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/f48cc2ef-f036-39c6-a032-9742608e0d90?imageView2/2/w/360/format/webp",
+        "description": "新闻媒体",
+        "follower": 0,
+        "id": "60dfe4a6000000000101e577",
+        "nickname": "我读人民日报",
+        "url": "https://www.xiaohongshu.com/user/profile/60dfe4a6000000000101e577",
+        "user_id": "60dfe4a6000000000101e577"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3282fiu6q70004013lm2dfv8s07lde1g?imageView2/2/w/360/format/webp",
+        "description": "新闻媒体",
+        "follower": 0,
+        "id": "54ba84d7b4c4d65f50fffd1c",
+        "nickname": "人民日报健康客户端",
+        "url": "https://www.xiaohongshu.com/user/profile/54ba84d7b4c4d65f50fffd1c",
+        "user_id": "54ba84d7b4c4d65f50fffd1c"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo31tg23gb55e6g5n87417lm6qffvjht08?imageView2/2/w/360/format/webp",
+        "description": "小红书号：770692481",
+        "follower": 0,
+        "id": "5d07204f0000000016031b4f",
+        "nickname": "人民日报金句摘抄",
+        "url": "https://www.xiaohongshu.com/user/profile/5d07204f0000000016031b4f",
+        "user_id": "5d07204f0000000016031b4f"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo324qpdemlhs005pve8c2inqfg4vlcs60?imageView2/2/w/360/format/webp",
+        "description": "小红书号：95311696678",
+        "follower": 0,
+        "id": "67ee4305000000000a03e9f0",
+        "nickname": "人民日报摘抄",
+        "url": "https://www.xiaohongshu.com/user/profile/67ee4305000000000a03e9f0",
+        "user_id": "67ee4305000000000a03e9f0"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo327cn8fmu6q1g5qndjn4h8p010e97lrg?imageView2/2/w/360/format/webp",
+        "description": "小红书号：42330172226",
+        "follower": 0,
+        "id": "6aed9dc90000000005006401",
+        "nickname": "人民日报金句摘抄",
+        "url": "https://www.xiaohongshu.com/user/profile/6aed9dc90000000005006401",
+        "user_id": "6aed9dc90000000005006401"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo324rqvsk4246g5ovtjrmqa68hdft43k8?imageView2/2/w/360/format/webp",
+        "description": "小红书号：2272426895",
+        "follower": 0,
+        "id": "63fd9eed0000000029011911",
+        "nickname": "人民日报每日文摘",
+        "url": "https://www.xiaohongshu.com/user/profile/63fd9eed0000000029011911",
+        "user_id": "63fd9eed0000000029011911"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo325cbsislkc605qgc3vh0g303g1s3gi0?imageView2/2/w/360/format/webp",
+        "description": "书刊读物",
+        "follower": 0,
+        "id": "6a0c1fe20000000002000c03",
+        "nickname": "人民日报出版社青少年阅读",
+        "url": "https://www.xiaohongshu.com/user/profile/6a0c1fe20000000002000c03",
+        "user_id": "6a0c1fe20000000002000c03"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3258un04bl06g5ppfk49739d04rvun90?imageView2/2/w/360/format/webp",
+        "description": "小红书号：94146527189",
+        "follower": 0,
+        "id": "672fa112000000001c01a5a0",
+        "nickname": "人民日报文摘精选",
+        "url": "https://www.xiaohongshu.com/user/profile/672fa112000000001c01a5a0",
+        "user_id": "672fa112000000001c01a5a0"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3230e5qaj7k005num3qc0bheductrrig?imageView2/2/w/360/format/webp",
+        "description": "小红书号：1017476277",
+        "follower": 0,
+        "id": "5fd61e98000000000101c5cd",
+        "nickname": "人民日报金句摘抄",
+        "url": "https://www.xiaohongshu.com/user/profile/5fd61e98000000000101c5cd",
+        "user_id": "5fd61e98000000000101c5cd"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo321psu3qonk6g5qhrjb23nn00b1pmm18?imageView2/2/w/360/format/webp",
+        "description": "小红书号：63079499609",
+        "follower": 0,
+        "id": "6a3b9ac4000000000e03dc00",
+        "nickname": "人民日报金句",
+        "url": "https://www.xiaohongshu.com/user/profile/6a3b9ac4000000000e03dc00",
+        "user_id": "6a3b9ac4000000000e03dc00"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo327a9qcak6q705p77668ga19dfpds9u0?imageView2/2/w/360/format/webp",
+        "description": "小红书号：8601456116",
+        "follower": 0,
+        "id": "64e73191000000000101052d",
+        "nickname": "人民日报金句",
+        "url": "https://www.xiaohongshu.com/user/profile/64e73191000000000101052d",
+        "user_id": "64e73191000000000101052d"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo320mn3v1mm20g5n8a2v1470ashje4kkg?imageView2/2/w/360/format/webp",
+        "description": "小红书号：779663814",
+        "follower": 0,
+        "id": "5d0a17c2000000001003815c",
+        "nickname": "人民日报金句摘抄",
+        "url": "https://www.xiaohongshu.com/user/profile/5d0a17c2000000001003815c",
+        "user_id": "5d0a17c2000000001003815c"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo322v7hhj47u605pp0gcd7dpnt6o2fee8?imageView2/2/w/360/format/webp",
+        "description": "小红书号：94130309423",
+        "follower": 0,
+        "id": "6720831a000000001d02e6fd",
+        "nickname": "人民日报.清醒笔记",
+        "url": "https://www.xiaohongshu.com/user/profile/6720831a000000001d02e6fd",
+        "user_id": "6720831a000000001d02e6fd"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo325sbm9epkq6g5qe3g5ft334lu4uh8u0?imageView2/2/w/360/format/webp",
+        "description": "小红书号：49364287125",
+        "follower": 0,
+        "id": "69c3815f0000000034018c95",
+        "nickname": "人民日报素材积累",
+        "url": "https://www.xiaohongshu.com/user/profile/69c3815f0000000034018c95",
+        "user_id": "69c3815f0000000034018c95"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo321ecaqquna005ncb135g8bvv7a2dea0?imageView2/2/w/360/format/webp",
+        "description": "小红书号：254999202",
+        "follower": 0,
+        "id": "5d8b08cb0000000001002fff",
+        "nickname": "人民日报夜读文摘",
+        "url": "https://www.xiaohongshu.com/user/profile/5d8b08cb0000000001002fff",
+        "user_id": "5d8b08cb0000000001002fff"
+      },
+      {
+        "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo318d9n6aik6d04bfc4ei0h26788u9uao?imageView2/2/w/360/format/webp",
+        "description": "小红书号：296265286",
+        "follower": 0,
+        "id": "5bc42408b1afdf0001d488c7",
+        "nickname": "人民日报金句精读",
+        "url": "https://www.xiaohongshu.com/user/profile/5bc42408b1afdf0001d488c7",
+        "user_id": "5bc42408b1afdf0001d488c7"
+      }
+    ],
+    "next_cursor": "xc1.8eca4931.aG90MjdxY3Ric2tpM2UxbmlraXd6",
+    "page": 1,
+    "page_size": 20,
+    "total": 0
+  },
+  "meta": {
+    "request_id": "a1157774-61ec-42c8-8e1f-f5a7a566e7f1",
+    "cost_fen": 0,
+    "balance_fen": 500,
+    "observation_id": "01M9Q4F663EN08FE79FXKJV1XW",
+    "observed_at": "2026-12-13T07:21:55.651Z",
+    "basis": "collected",
+    "contract_rev": 1,
+    "origin": "xmedi.cn"
+  }
+}

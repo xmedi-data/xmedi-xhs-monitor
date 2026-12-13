@@ -1,0 +1,39 @@
+# 小红书笔记监控配置
+# 复制为 config.yaml 后修改。API Key 不写在配置文件里，用环境变量 XMEDI_API_KEY。
+
+# 监控的小红书号列表。user_id 获取方式：
+#   python monitor.py --search "昵称关键词"   # 按关键词搜，从候选里挑（昵称可能重名，按主页链接确认）
+# 也可以直接填小红书 App 里「分享主页」复制出来的链接（share_url）。
+# user_id 和 share_url 二选一，建议用 user_id——两个标识在数据库里是不同的命名空间，
+# 中途换标识会把历史笔记当成新笔记重新入库、重新通知。
+users:
+  - user_id: "5xxxxxxxxxxxxxxxxxxxxxx1"   # 24 位十六进制字符串
+    name: "示例小红书号"                    # 备注名，用于通知展示，选填
+  # - share_url: "https://www.xiaohongshu.com/user/profile/xxxx"
+  #   name: "另一个小红书号"
+
+# 轮询间隔（分钟），默认 30
+interval_minutes: 30
+
+# 是否为每条新笔记额外拉取详情（xhs.notes.detail，含点赞/评论/收藏/分享数、正文、图集数，每次单独计费）
+# 笔记列表接口不返回互动数，需要互动数或正文就开这个。
+# 拉取失败的笔记会标记为待补，下一轮自动重试，不会永久缺失。
+fetch_detail: false
+
+# 通知方式：都不配置则只打印到控制台和日志。可多种同时启用。
+notify:
+  # 1) 通用 Webhook：把新笔记 JSON POST 到你的服务
+  # webhook_url: "https://your-server.example.com/hook"
+  # webhook_format: "raw"        # raw=原始JSON / wecom=企业微信机器人 / feishu=飞书机器人
+
+  # 2) Server酱：推送到微信，https://sct.ftqq.com 免费领取 SendKey
+  # serverchan_sendkey: "SCTxxxxxxxx"
+
+  # 3) 邮件通知
+  # email:
+  #   smtp_host: "smtp.qq.com"
+  #   smtp_port: 465
+  #   user: "your@qq.com"
+  #   password: "SMTP授权码"
+  #   from: "your@qq.com"
+  #   to: ["receiver@example.com"]

@@ -1,0 +1,37 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "author": {
+      "id": "63d11800000000002702bee2",
+      "name": "人民日报",
+      "red_id": "5061832029",
+      "user_id": "63d11800000000002702bee2"
+    },
+    "description": "1985年，时任河北省正定县委书记的习近平率团访问美国艾奥瓦州，与当地人民结下深厚友谊。2012年，习近平重返故地，与老朋友们再次相聚。回首往事，他说：“对我来讲，你们就是美国。”\n\t\n国之交在于民相亲，习近平始终重视中美两国人民之间的友好往来。2023年，习近平宣布，中方未来5年愿邀请5万名美国青少年来华交流学习。2026年，他再次向美国青少年发出邀约，宣布未来5年中方将邀请10万名美国青少年来华交流学习。\n\t\n从艾奥瓦州出发，这份跨越太平洋的深情厚谊，正由一代代年轻人接续书写。\n#学习时间[话题]#  #美国[话题]#  #中美[话题]#",
+    "id": "6b1d69f00000000013008d8a",
+    "image_count": 1,
+    "note_id": "6b1d69f00000000013008d8a",
+    "note_type": "video",
+    "publish_time": "2026-12-13T05:00:14Z",
+    "stats": {
+      "collect": 111,
+      "comment": 0,
+      "like": 1134,
+      "share": 35
+    },
+    "thumbnail": "https://sns-i11.rednotecdn.com/spectrum/1040g34o328mdconm2e005ouh3009tfn22cgm2so?imageView2/2/w/576/format/heif/q/58%7CimageMogr2/strip&redImage/frame/0/enhance/4&ap=1&sc=V_PRV&sign=91434bb6232b845622575c14ea1d3a24&t=6b1e47d9",
+    "title": "跨越太平洋的深情厚谊",
+    "url": "https://www.xiaohongshu.com/explore/6b1d69f00000000013008d8a"
+  },
+  "meta": {
+    "request_id": "8b1c7e06-552d-42a4-b461-96c02910aad5",
+    "cost_fen": 0,
+    "balance_fen": 500,
+    "observation_id": "01M9Q4HAZ1MMBFS0TZ6JFRC8E2",
+    "observed_at": "2026-12-13T07:23:06.081Z",
+    "basis": "collected",
+    "contract_rev": 1,
+    "origin": "xmedi.cn"
+  }
+}
