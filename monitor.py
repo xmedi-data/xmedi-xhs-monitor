@@ -33,12 +33,12 @@ def load_config(path: str) -> dict:
 
 def search_users(client: XmediClient, keyword: str) -> None:
     """按关键词搜小红书用户，列出候选的昵称和 user_id，由人工挑选后填进配置。"""
-    data, meta = client.search_users(keyword)
+    data, _meta = client.search_users(keyword)
     items = data.get("items") or []
     if not items:
         print(f"没有搜到与「{keyword}」相关的小红书用户")
         return
-    print(f"「{keyword}」搜索结果（cost_fen={meta.get('cost_fen')}）：")
+    print(f"「{keyword}」搜索结果：")
     for i, it in enumerate(items, 1):
         follower = it.get("follower")
         follower_text = f"，粉丝 {follower}" if follower not in (None, "") else ""
@@ -66,14 +66,13 @@ MAX_DETAIL_PER_ROUND = 30
 
 
 def check_user(client: XmediClient, storage: Storage, user: dict, cfg: dict) -> dict:
-    """检查单个小红书号，返回 {new: 新笔记数, cost: 本轮费用(分)}。余额不足时抛 XmediError 中断。
+    """检查单个小红书号，返回 {new: 新笔记数}。余额不足时抛 XmediError 中断。
 
     处理顺序：先落库 → 再补详情 → 最后通知。
     详情补查覆盖所有 want_detail=1 且尚未拿到的笔记（含本轮新入库的和历史补查失败的），
     单次失败的笔记不会永久缺失，下一轮会自动重试。"""
     user_id, share_url, key, name = user_identity(user)
-    data, meta = client.user_notes(user_id=user_id, share_url=share_url)
-    cost = meta.get("cost_fen") or 0
+    data, _meta = client.user_notes(user_id=user_id, share_url=share_url)
     items = data.get("items") or []
     seen = storage.seen_keys(key)
     new_items = [it for it in items if storage.note_key(it) and storage.note_key(it) not in seen]
@@ -97,8 +96,7 @@ def check_user(client: XmediClient, storage: Storage, user: dict, cfg: dict) -> 
     if fetch_detail:
         for note_id in storage.pending_details(key, limit=MAX_DETAIL_PER_ROUND):
             try:
-                detail, m2 = client.note_detail(note_id=note_id)
-                cost += m2.get("cost_fen") or 0
+                detail, _m2 = client.note_detail(note_id=note_id)
                 storage.update_detail(key, note_id, detail)
                 detail_map[note_id] = detail
             except XmediError as exc:
@@ -117,16 +115,15 @@ def check_user(client: XmediClient, storage: Storage, user: dict, cfg: dict) -> 
             # notified=1 表示通知流程已执行；notify 内部失败只记日志不报错，不代表送达
             notify(notify_cfg, title, text)
             storage.mark_notified(key, note_id)
-    return {"new": len(inserted_items), "cost": cost}
+    return {"new": len(inserted_items)}
 
 
 def run_once(client: XmediClient, storage: Storage, cfg: dict) -> dict:
-    total = {"new": 0, "cost": 0, "errors": 0}
+    total = {"new": 0, "errors": 0}
     for user in cfg["users"]:
         try:
             result = check_user(client, storage, user, cfg)
             total["new"] += result["new"]
-            total["cost"] += result["cost"]
         except XmediError as exc:
             if exc.error_code == "INSUFFICIENT_BALANCE":
                 log.error("余额不足，监控停止。请到 https://www.xmedi.cn/console 充值")
@@ -170,13 +167,13 @@ def main() -> None:
 
     if args.once:
         total = run_once(client, storage, cfg)
-        log.info("本轮完成：新笔记 %d 条，费用 %s 分，错误 %d 个", total["new"], total["cost"], total["errors"])
+        log.info("本轮完成：新笔记 %d 条，错误 %d 个", total["new"], total["errors"])
         return
 
     log.info("开始持续监控 %d 个小红书号，每 %d 分钟一轮", len(cfg["users"]), interval // 60)
     while True:
         total = run_once(client, storage, cfg)
-        log.info("本轮完成：新笔记 %d 条，费用 %s 分，错误 %d 个", total["new"], total["cost"], total["errors"])
+        log.info("本轮完成：新笔记 %d 条，错误 %d 个", total["new"], total["errors"])
         time.sleep(interval)
 
 

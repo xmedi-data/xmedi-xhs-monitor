@@ -4,7 +4,6 @@
 
 接口文档：https://www.xmedi.cn/docs
 认证方式：请求头 X-XMEDI-Key，Key 在 https://www.xmedi.cn/console 创建。
-计费规则：业务成功（code=0）才扣费，失败不扣费；费用见响应 meta.cost_fen（单位：分）。
 """
 from __future__ import annotations
 
@@ -121,5 +120,5 @@ class XmediClient:
         return self.post("/xhs/notes/detail", body)
 
     def balance(self) -> tuple[dict, dict]:
-        """账户余额，不扣费。接口：account.balance"""
+        """账户余额查询。接口：account.balance"""
         return self.get("/account/balance")
